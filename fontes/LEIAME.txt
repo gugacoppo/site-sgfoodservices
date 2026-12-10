@@ -1,0 +1,5 @@
+Fontes hospedadas neste site:
+- Gloock — Copyright The Gloock Project Authors — SIL Open Font License 1.1
+- Archivo — Copyright The Archivo Project Authors — SIL Open Font License 1.1
+Licença: https://openfontlicense.org
+Arquivos obtidos do Google Fonts (subconjunto latin, WOFF2).

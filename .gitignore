@@ -1,0 +1,7 @@
+# Ferramentas locais (impeccable / Claude Code) — não vão para o site público
+.claude/
+.impeccable/
+
+# Registros de design locais (têm caminhos do PC; o GitHub Pages publicaria os .md)
+PRODUCT.md
+DESIGN.md
