@@ -1,0 +1,24 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#1f2a24;background:#f7f8f6;line-height:1.6}
+a{color:#2e7d4f}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+header{background:#1f4d36;color:#fff}
+header .wrap{display:flex;justify-content:space-between;align-items:center;min-height:60px;gap:16px;flex-wrap:wrap}
+.marca{font-weight:700;letter-spacing:.3px}
+nav a{color:#fff;text-decoration:none;margin-left:18px;opacity:.9}
+nav a:hover{opacity:1;text-decoration:underline}
+main{padding:40px 20px 56px}
+.hero h1{font-size:2rem;line-height:1.25;margin:0 0 12px}
+.hero p{font-size:1.1rem;color:#3d4a43;margin:0}
+section{margin-top:40px}
+h2{font-size:1.3rem;margin:0 0 12px;color:#1f4d36}
+.lista{padding-left:20px}
+.lista li{margin-bottom:8px}
+.dados dl{display:grid;grid-template-columns:max-content 1fr;gap:8px 20px;background:#fff;border:1px solid #dfe4df;border-radius:8px;padding:20px;margin:0}
+.dados dt{font-weight:600;color:#56635b}
+.dados dd{margin:0}
+.texto h1{font-size:1.8rem;margin:0 0 4px}
+.texto h2{margin-top:32px}
+.atualizado{color:#6b766f;margin-top:0}
+footer{border-top:1px solid #dfe4df;padding:20px 0;font-size:.9rem;color:#56635b}
+@media (max-width:560px){.dados dl{grid-template-columns:1fr}.dados dt{margin-top:8px}.hero h1{font-size:1.6rem}}
