@@ -373,6 +373,159 @@ p, li, dd { text-wrap: pretty; }
 }
 .lista-servicos dd { margin: 0; color: var(--tinta-suave); max-width: 46ch; }
 
+/* ---------- Cardápios: o que não muda e as datas marcadas ---------- */
+
+.cardapio-grade {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  gap: clamp(36px, 6vw, 88px);
+  align-items: start;
+}
+.cardapio-grade .lista-servicos { margin-top: 0; }
+
+.especiais {
+  background: var(--branco);
+  border: 1px solid var(--linha);
+  border-radius: 6px;
+  padding: clamp(28px, 4vw, 48px);
+  box-shadow: 0 24px 48px -36px rgba(43, 16, 19, 0.35);
+}
+.especiais h3 { font-size: clamp(1.6rem, 2.4vw, 2rem); margin-bottom: 8px; }
+.especiais > p { margin: 0; color: var(--tinta-suave); }
+.especiais-lista {
+  list-style: none;
+  margin: 26px 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 0;
+  font-family: var(--display);
+  font-size: clamp(1.55rem, 2.6vw, 2.3rem);
+  line-height: 1.25;
+  color: var(--parede);
+}
+.especiais-lista li:not(:last-child)::after {
+  content: "·";
+  margin-inline: 0.35em;
+  color: var(--laranja);
+}
+.especiais .nota { font-size: 0.92rem; font-style: italic; }
+
+/* ---------- O padrão dos restaurantes (de volta à parede) ---------- */
+
+.padrao {
+  background: var(--parede);
+  color: var(--branco);
+  padding-block: var(--ritmo);
+}
+.padrao-cabeca {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 16px clamp(40px, 6vw, 96px);
+  align-items: end;
+  margin-bottom: clamp(32px, 4vw, 48px);
+}
+.padrao h2 { font-size: clamp(2.2rem, 4.6vw, 3.8rem); max-width: 13ch; }
+.padrao-cabeca p { margin: 0; color: var(--rosado); font-size: 1.12rem; max-width: 44ch; }
+
+.galeria {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  gap: 16px;
+}
+.galeria .grande { grid-row: span 2; }
+.galeria .janela img {
+  height: 100%;
+  min-height: 200px;
+  object-fit: cover;
+  object-position: 50% 50%;
+  animation: none;
+}
+.legenda { margin: 14px 0 0; color: var(--rosado-forte); font-size: 0.9rem; }
+
+.uniformes {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: clamp(28px, 5vw, 72px);
+  align-items: center;
+  margin-top: clamp(56px, 7vw, 96px);
+}
+.uniformes h3 { font-size: clamp(1.7rem, 2.6vw, 2.2rem); margin-bottom: 12px; }
+.uniformes p { margin: 0; color: var(--rosado); max-width: 40ch; }
+.uniformes figure {
+  margin: 0;
+  background: var(--branco);
+  padding: clamp(10px, 2vw, 20px);
+  border-radius: 4px;
+  box-shadow: 0 30px 60px -30px rgba(0, 0, 0, 0.6);
+}
+
+/* ---------- Gestão ---------- */
+
+.pilares {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(28px, 4vw, 56px);
+}
+.pilares > div { border-top: 2px solid var(--tinta); padding-top: 22px; }
+.pilares h3 { font-size: clamp(1.45rem, 2vw, 1.75rem); margin-bottom: 16px; }
+
+.cadeia, .itens { list-style: none; margin: 0; padding: 0; }
+.cadeia li {
+  position: relative;
+  padding: 0 0 16px 26px;
+  color: var(--tinta-suave);
+}
+.cadeia li strong { display: block; color: var(--tinta); font-weight: 700; }
+.cadeia li::before {
+  content: "";
+  position: absolute;
+  left: 3px;
+  top: 0.45em;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--vermelho);
+}
+.cadeia li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  left: 7px;
+  top: calc(0.45em + 12px);
+  bottom: 2px;
+  width: 1px;
+  background: var(--rosado-forte);
+}
+.itens li {
+  position: relative;
+  padding: 0 0 10px 22px;
+  color: var(--tinta-suave);
+}
+.itens li::before {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: 0.62em;
+  width: 10px;
+  height: 2px;
+  background: var(--vermelho);
+}
+
+/* ---------- Quem somos ---------- */
+
+.quem { background: var(--branco); }
+.quem-grade {
+  display: grid;
+  grid-template-columns: minmax(0, 6fr) minmax(0, 5fr);
+  gap: clamp(36px, 6vw, 96px);
+  align-items: start;
+}
+.quem-texto { margin: 0; font-size: 1.2rem; color: var(--tinta-suave); max-width: 52ch; }
+.valores { margin: 0; display: grid; gap: 22px; }
+.valores div { border-top: 1px solid var(--linha); padding-top: 18px; }
+.valores dt { font-family: var(--display); font-size: 1.45rem; line-height: 1.15; margin-bottom: 4px; }
+.valores dd { margin: 0; color: var(--tinta-suave); }
+
 /* ---------- Contato (de volta à parede) ---------- */
 
 .contato {
@@ -562,6 +715,9 @@ p, li, dd { text-wrap: pretty; }
   .servicos .janela { max-width: 520px; }
   .documento { grid-template-columns: 1fr; }
   .indice { position: static; }
+  .cardapio-grade, .padrao-cabeca, .uniformes, .pilares, .quem-grade { grid-template-columns: 1fr; }
+  .galeria { grid-template-columns: 1fr 1fr; }
+  .galeria .grande { grid-row: auto; grid-column: 1 / -1; }
 }
 
 @media (max-width: 640px) {
@@ -572,7 +728,7 @@ p, li, dd { text-wrap: pretty; }
   .marca .selo { height: 44px; }
   .marca .nome { height: 36px; }
   .menu { width: 100%; justify-content: flex-start; margin-left: -12px; }
-  .menu .fone { display: none; }
+  .menu .fone, .menu .so-largo { display: none; }
   .janela { padding: 5px; }
   .janela img { height: auto; aspect-ratio: 3 / 2; }
   .plaqueta dl { grid-template-columns: 1fr; gap: 2px; }
